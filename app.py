@@ -7,7 +7,7 @@ def home():
 
 @app.route("/about")
 def about():
-	return "My first Flask application on AWS EC2."
+	return "My first Flask application on AWS EC2. (VERSION 2!)"
 
 if __name__ == "__main__":
 	app.run(host="0.0.0.0", port=5000, debug=True)
